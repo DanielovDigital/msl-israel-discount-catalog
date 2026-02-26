@@ -1,0 +1,1 @@
+# msl-israel-discount-catalog
